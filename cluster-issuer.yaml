@@ -1,0 +1,9 @@
+# Applied once per cluster (NOT part of kustomization.yaml, because it needs the
+# cert-manager CRDs to exist first). Self-signed is fine for local clusters
+# (kind/minikube). For a real domain, swap in a Let's Encrypt ACME issuer.
+apiVersion: cert-manager.io/v1
+kind: ClusterIssuer
+metadata:
+  name: selfsigned-issuer
+spec:
+  selfSigned: {}
