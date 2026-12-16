@@ -5,6 +5,7 @@ metadata:
   name: wisecow
   annotations:
     cert-manager.io/cluster-issuer: selfsigned-issuer
+    traefik.ingress.kubernetes.io/router.middlewares: default-https-redirect@kubernetescrd
 spec:
   ingressClassName: traefik
   tls:

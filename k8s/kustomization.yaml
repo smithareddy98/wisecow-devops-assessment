@@ -4,6 +4,7 @@ resources:
   - deployment.yaml
   - service.yaml
   - ingress.yaml
+  - https-redirect.yaml
 images:
   - name: ghcr.io/smithareddy98/wisecow-devops-assessment
     newName: ghcr.io/smithareddy98/wisecow-devops-assessment
