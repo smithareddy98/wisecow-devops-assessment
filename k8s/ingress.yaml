@@ -1,14 +1,12 @@
-# TLS is terminated at the NGINX Ingress controller. The certificate is issued
-# by cert-manager (see cluster-issuer.yaml) into the secret `wisecow-tls`.
+
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: wisecow
   annotations:
     cert-manager.io/cluster-issuer: selfsigned-issuer
-    nginx.ingress.kubernetes.io/ssl-redirect: "true"
 spec:
-  ingressClassName: nginx
+  ingressClassName: traefik
   tls:
     - hosts:
         - wisecow.local
